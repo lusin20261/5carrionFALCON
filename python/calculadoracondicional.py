@@ -20,4 +20,19 @@ while True:
      print("El resultado de la suma es:", num1 + num2)
 
  elif opcion == "2":
+    num1 = input("ingresa el primer numero de los mas cheveres")
+    num1 = int(num1)
+    num2 = input("ingresa el segundo numero mas cheveres")
+    num2 = int(num2)
+    print("el resultado de la resta mas chevere es:",num1 - num2)
+
+ elif opcion == "3":
+    print("¡gracias por visitar mi calculadora de lo cheveres!")
+    break
+
+ else:
+    print("opcion incorrecta. intenta nuevamente.")   
     
+    print("==================================")
+    print("       ¡HASTA PRONTO!")
+    print("==================================")
